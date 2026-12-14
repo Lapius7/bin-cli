@@ -317,6 +317,9 @@ var messages = map[string][2]string{
 
 	// ---- ログイン ----
 	"bin ログイン": {"bin login", "bin 로그인"},
+	"ログインに失敗しました(認可コードを受信できませんでした: %s)": {"Login failed (no authorization code received: %s)", "로그인에 실패했습니다 (인증 코드를 받지 못했습니다: %s)"},
+	"ログインに失敗しました: %s %s": {"Login failed: %s %s", "로그인에 실패했습니다: %s %s"},
+	"タイムアウトしました(%s以内にブラウザでのログインが完了しませんでした。もう一度 `bin login` からやり直してください)": {"Timed out: login was not completed in the browser within %s. Run `bin login` again", "시간이 초과되었습니다 (%s 안에 브라우저 로그인이 완료되지 않았습니다). `bin login` 부터 다시 시도하세요"},
 	"処理中...":   {"Processing...", "처리 중..."},
 	"ログインに失敗しました。このタブを閉じてCLIを確認してください。":                {"Login failed. Close this tab and check the CLI.", "로그인에 실패했습니다. 이 탭을 닫고 CLI를 확인하세요."},
 	"ログインが完了しました。このタブを閉じてください。":                        {"You are logged in. You can close this tab.", "로그인이 완료되었습니다. 이 탭을 닫으세요."},
