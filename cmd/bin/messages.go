@@ -203,7 +203,7 @@ var messages = map[string][2]string{
 	// ---- 使い方(bin help) ----
 	"bin.lapius7.com CLIクライアント ": {"bin.lapius7.com CLI client ", "bin.lapius7.com CLI 클라이언트 "},
 	"認証":                         {"Authentication", "인증"},
-	"ブラウザでLapount(account.lapius7.com)にログインする":                    {"Log in to Lapount (account.lapius7.com) in your browser", "브라우저에서 Lapount(account.lapius7.com)에 로그인"},
+	"ブラウザでLapount(id.lapius7.com)にログインする":                    {"Log in to Lapount (id.lapius7.com) in your browser", "브라우저에서 Lapount(id.lapius7.com)에 로그인"},
 	"デバイスコード方式でログインする(SSH越し等、手元でブラウザが開けない場合)":                     {"Log in with a device code (for SSH sessions etc. where no local browser is available)", "디바이스 코드 방식으로 로그인 (SSH 접속 등 로컬 브라우저를 열 수 없는 경우)"},
 	"ログアウトする(このCLIのセッションをサーバー側でも失効させる)":                           {"Log out (also revokes this CLI's session on the server)", "로그아웃 (이 CLI의 세션을 서버에서도 무효화)"},
 	"自分のアカウント情報(連携・2段階認証・Gistの集計など)を表示する":                         {"Show your account info (linked logins, two-factor, gist stats, etc.)", "내 계정 정보 표시 (연동, 2단계 인증, Gist 집계 등)"},

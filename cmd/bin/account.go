@@ -311,7 +311,7 @@ func cmdWhoami() {
 	if handle != "" {
 		printField(T("ユーザーページ"), cfg.SiteURL+"/u/"+handle)
 	}
-	printField(T("プロフィール編集"), "https://account.lapius7.com/dashboard")
+	printField(T("プロフィール編集"), "https://id.lapius7.com/dashboard")
 
 	if au != nil {
 		fmt.Println()

@@ -60,8 +60,8 @@ var (
 var helpDocs = map[string]helpDoc{
 	"login": {
 		usage: []string{"bin login [--device]"},
-		ja:    "ブラウザでLapount(account.lapius7.com)にログインします。ログインすると Gist の作成・編集・削除などができます(閲覧や bin try は不要)。",
-		en:    "Log in with Lapount (account.lapius7.com) in your browser. Needed to create, edit or delete gists (not for viewing or bin try).",
+		ja:    "ブラウザでLapount(id.lapius7.com)にログインします。ログインすると Gist の作成・編集・削除などができます(閲覧や bin try は不要)。",
+		en:    "Log in with Lapount (id.lapius7.com) in your browser. Needed to create, edit or delete gists (not for viewing or bin try).",
 		opts:  []helpOpt{{"--device", "デバイスコード方式。SSH越しなど、手元でブラウザが開けないときに使う", "Device-code flow, for SSH sessions where no browser can open"}},
 		ex:    []string{"bin login", "bin login --device"},
 	},

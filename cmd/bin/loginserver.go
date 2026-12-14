@@ -19,7 +19,7 @@ import (
 )
 
 const (
-	accountURL = "https://account.lapius7.com"
+	accountURL = "https://id.lapius7.com"
 	// Lapount に登録された、この CLI の client_id(公開クライアント。秘密情報ではない)。
 	lapountClientID = "lp_WxjTLN60r2YdI-YnR-3JN-Zr"
 	// ブラウザでの操作を待つ時間(認可コード自体の有効期限は60秒)。
@@ -53,7 +53,7 @@ func resultPage(msg string) string {
 <body><div class="box"><h1>` + html.EscapeString(msg) + `</h1></div></body></html>`
 }
 
-// loginViaBrowser は Lapount(account.lapius7.com)の標準の認可コード+PKCE(S256)でログインする
+// loginViaBrowser は Lapount(id.lapius7.com)の標準の認可コード+PKCE(S256)でログインする
 // (RFC 8252: ループバックのリダイレクト)。トークンは URL に載らず、認可コードを PKCE の検証つきで
 // 交換して受け取る。state でブラウザからの戻りを確かめる。
 func loginViaBrowser(cfg Config) (*Session, error) {

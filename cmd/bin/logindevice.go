@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-// loginViaDeviceCode はaccount.lapius7.comのdevice code方式でログインする。
+// loginViaDeviceCode はid.lapius7.comのdevice code方式でログインする。
 // loginViaBrowser(ローカルにコールバック待受サーバーを立てる方式)と違い、CLI自身は
 // ポートを一切開かない。SSH越しの作業など、CLIを動かしている端末とブラウザを開く端末が
 // 別々の場合(ブラウザからCLIのlocalhostに戻ってこれない場合)向け。

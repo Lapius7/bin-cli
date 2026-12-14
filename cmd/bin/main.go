@@ -152,7 +152,7 @@ func printUsage() {
 	fmt.Printf("%s %s\n\n", bold("bin"), dim(T("bin.lapius7.com CLIクライアント ")+version))
 
 	printUsageSection(T("認証"), [][2]string{
-		{"bin login", T("ブラウザでLapount(account.lapius7.com)にログインする")},
+		{"bin login", T("ブラウザでLapount(id.lapius7.com)にログインする")},
 		{"bin login --device", T("デバイスコード方式でログインする(SSH越し等、手元でブラウザが開けない場合)")},
 		{"bin logout", T("ログアウトする(このCLIのセッションをサーバー側でも失効させる)")},
 		{"bin whoami", T("自分のアカウント情報(連携・2段階認証・Gistの集計など)を表示する")},
